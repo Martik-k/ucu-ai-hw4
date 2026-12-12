@@ -1,0 +1,14 @@
+== --model outputs/lora_mamay_sft_merged --name mamay_sft --strategy tool --split test --n 8 --temp 0.7
+RESULT test_mamay_sft_tool_sc8.jsonl: 3561 rows, gen 2434s, no answer 0
+/home/marta/Desktop/ucu/year3/AI/hm-4/submissions/sub04_mamay_sft_tool_sc8.csv | no answer (written as 0): 0
+dropped 33 problems identical to val/test statements
+kept 1323/1674 synthetic problems; min/max per skill 24/60
+== SFT2 mamay + synth
+train conversations: 3544 (2221 from 1147 train-fold problems, 1323 synthetic)
+train loss first/last: 0.8593127250671386 0.1333966612815857 runtime s: 2049.9404
+saved outputs/lora_mamay_sft_synth and outputs/lora_mamay_sft_synth_merged
+== --model outputs/lora_mamay_sft_synth_merged --name mamay_sft_synth --strategy tool --split val
+RESULT val_mamay_sft_synth_tool.jsonl: 306 rows, gen 27s, no answer 0, accuracy 0.9346
+== --model outputs/lora_mamay_sft_synth_merged --name mamay_sft_synth --strategy tool --split val --n 8 --temp 0.7
+RESULT val_mamay_sft_synth_tool_sc8.jsonl: 306 rows, gen 211s, no answer 0, accuracy 0.9804
+QUEUE4 DONE

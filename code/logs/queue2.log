@@ -1,0 +1,12 @@
+== --model gemma --strategy fs_tool --split test --shots outputs/teacher_tool.jsonl --k 3
+RESULT test_gemma_fs_tool.jsonl: 3561 rows, gen 1037s, no answer 7
+/home/marta/Desktop/ucu/year3/AI/hm-4/submissions/sub02_gemma_fs_tool_greedy.csv
+== --model gemma --strategy fs_tool --split val --shots outputs/teacher_tool.jsonl --k 3 --n 8 --temp 0.7
+RESULT val_gemma_fs_tool_sc8.jsonl: 306 rows, gen 297s, no answer 0, accuracy 0.9869
+== --model mamay --strategy fs_tool --split val --shots outputs/teacher_tool.jsonl --k 3 --n 8 --temp 0.7
+RESULT val_mamay_fs_tool_sc8.jsonl: 306 rows, gen 294s, no answer 0, accuracy 0.9837
+== SFT mamay
+train conversations: 2221 (2221 from 1147 train-fold problems, 0 synthetic)
+train loss first/last: 0.8914735794067383 0.19449464082717896 runtime s: 1325.1357
+saved outputs/lora_mamay_sft and outputs/lora_mamay_sft_merged
+QUEUE2 DONE

@@ -1,0 +1,16 @@
+== mamay direct
+RESULT val_mamay_direct.jsonl: 306 rows, gen 4s, no answer 0, accuracy 0.7157
+== mamay cot
+RESULT val_mamay_cot.jsonl: 306 rows, gen 44s, no answer 7, accuracy 0.7320
+== mamay plan
+RESULT val_mamay_plan.jsonl: 306 rows, gen 79s, no answer 1, accuracy 0.8072
+== mamay tool
+RESULT val_mamay_tool.jsonl: 306 rows, gen 21s, no answer 20, accuracy 0.7745
+== gemma direct
+RESULT val_gemma_direct.jsonl: 306 rows, gen 4s, no answer 0, accuracy 0.6797
+== gemma cot
+RESULT val_gemma_cot.jsonl: 306 rows, gen 52s, no answer 3, accuracy 0.7386
+== gemma plan
+RESULT val_gemma_plan.jsonl: 306 rows, gen 93s, no answer 5, accuracy 0.8758
+== gemma tool
+RESULT val_gemma_tool.jsonl: 306 rows, gen 26s, no answer 21, accuracy 0.8072

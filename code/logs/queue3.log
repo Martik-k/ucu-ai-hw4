@@ -1,0 +1,24 @@
+== --model outputs/lora_mamay_sft_merged --name mamay_sft --strategy tool --split val
+RESULT val_mamay_sft_tool.jsonl: 306 rows, gen 27s, no answer 0, accuracy 0.9641
+== --model outputs/lora_mamay_sft_merged --name mamay_sft --strategy fs_tool --split val --shots outputs/teacher_tool.jsonl --k 3
+RESULT val_mamay_sft_fs_tool.jsonl: 306 rows, gen 89s, no answer 0, accuracy 0.9837
+== --model outputs/lora_mamay_sft_merged --name mamay_sft --strategy tool --split val --n 8 --temp 0.7
+RESULT val_mamay_sft_tool_sc8.jsonl: 306 rows, gen 209s, no answer 0, accuracy 0.9869
+== --model gemma --strategy fs_tool --split test --shots outputs/teacher_tool.jsonl --k 3 --n 8 --temp 0.7
+RESULT test_gemma_fs_tool_sc8.jsonl: 3561 rows, gen 3396s, no answer 0
+/home/marta/Desktop/ucu/year3/AI/hm-4/submissions/sub03_gemma_fs_tool_sc8.csv | no answer (written as 0): 0
+== synth gen
+(EngineCore pid=1672677) INFO 12-12 04:42:00 [core.py:1962] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=1672677) INFO 12-12 04:42:00 [core.py:1993] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1672677) INFO 12-12 04:42:00 [core.py:1797] [shutdown] EngineCore: exiting busy loop
+== --model qwen --input data/synth_problems.csv --split synth --strategy tool --n 4 --temp 0.7
+FAILED
+(MainProcess pid=1674451) INFO 12-12 04:57:26 [core_client.py:836] [shutdown] MPClient: engine manager stopped
+(MainProcess pid=1674451) INFO 12-12 04:57:26 [core_client.py:837] [shutdown] MPClient: cleaning up background resources
+(MainProcess pid=1674451) INFO 12-12 04:57:26 [core_client.py:839] [shutdown] MPClient: complete
+== --model qwen --input data/synth_problems.csv --split synth --strategy plan --n 2 --temp 0.7
+FAILED
+(EngineCore pid=1688409) INFO 12-12 05:20:42 [core.py:1993] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1688409) INFO 12-12 05:20:42 [core.py:1797] [shutdown] EngineCore: exiting busy loop
+(MainProcess pid=1688256) WARNING 12-12 05:20:43 [core_client.py:879] [shutdown] MPClient: engine core exited unexpectedly; starting cleanup
+QUEUE3 DONE
